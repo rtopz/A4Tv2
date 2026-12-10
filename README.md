@@ -74,6 +74,12 @@ See Voron Design instructions to install TAP.<br/>
   - **Backflow inhibitor built into duct:** Designed for GDStime 12k 4010 fans, with the backflow inhibitor built in. Take the front off the fan before installing into the duct.
   - **Generic duct:** Fits most 4010 fans. Requires backflow inhibitors to be installed in the same way as A4T. Good for reusing fans with inhibitors already glued in place.
 
+> [!WARNING]
+>## Some fans don't fit
+> These fans are known to be incompatible
+> * Creality PB04010MS4 4010
+> * HoneyBadger 9K 4010 (12K version is OK)
+
 <br><br>
 
 ## Bill of Materials (Draft)
